@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Старт восстановления. Женское здоровье</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bento-gap: 1rem;
+            --bento-radius: 2.5rem;
+            --purple-deep: #2D1B4D;
+            --purple-main: #7C3AED;
+            --purple-soft: #F5F2FF;
+            --purple-border: #E8E2FF;
+        }
+        
+        body {
+            background-color: #FAFAFE;
+            color: #1A1A1A;
+            -webkit-font-smoothing: antialiased;
+            letter-spacing: -0.01em;
+        }
+
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+        
+        .bento-card {
+            background: #FFFFFF;
+            border: 1px solid var(--purple-border);
+            border-radius: var(--bento-radius);
+            padding: 2rem;
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .bento-card:hover {
+            border-color: var(--purple-main);
+            transform: translateY(-2px);
+        }
+
+        .bento-card-dark {
+            background: var(--purple-deep);
+            color: #FFFFFF;
+            border: none;
+        }
+
+        .bento-card-accent {
+            background: #F0EBFF;
+            border: none;
+        }
+
+        /* Smooth reveal for accordion */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease-out;
+        }
+        .accordion-content.open {
+            grid-template-rows: 1fr;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom UI Elements */
+        .pill {
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+        }
+
+        ::selection {
+            background: #DDD6FE;
+            color: #2D1B4D;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="font-sans no-scrollbar">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
